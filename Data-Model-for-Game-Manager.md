@@ -1,4 +1,5 @@
-```Quiz{
+```
+Quiz{
 id:string,
 name:string,
 topics:topic[],
