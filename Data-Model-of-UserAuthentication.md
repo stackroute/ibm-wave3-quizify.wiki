@@ -1,10 +1,10 @@
 ```
 userRegistration{
-          "userId":string,
-          "userName":string,
-          "password":string,
-          "email-ID":string,
-          "interest":string[],
-          "gender":string
+          "userId": string,
+          "userName": string,
+          "password": string,
+          "email-ID": string,
+          "interest": string[],
+          "gender": string
 }
 ```
