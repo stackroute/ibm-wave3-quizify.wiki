@@ -1,7 +1,8 @@
 ```
 Datamodel:
 {
-"username": string,
-"password": string
+"userid": string,
+"password": string,
+"role": string
 }
 ```
