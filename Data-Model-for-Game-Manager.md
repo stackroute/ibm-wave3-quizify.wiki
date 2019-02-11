@@ -5,6 +5,6 @@ Quiz{
    "topics": topic[],
    "timeLimit": time,
    "questions": question[],
-   "level": string[];
+   "level": string;
 }
 ```
