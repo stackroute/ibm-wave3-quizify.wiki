@@ -1,8 +1,7 @@
 ```
-Datamodel:
-{
-"userid": string,
-"password": string,
-"role": string
+Registration{
+      "userid": string,
+      "password": string,
+      "role": string
 }
 ```
