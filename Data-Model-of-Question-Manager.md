@@ -6,14 +6,31 @@ question {
     "options": string [],
     "answer": string,
     "level": string,
-    "point": number
-    }
+    "point": number,
+    "user": User
+}
 ```
 ```
 Topic {
     "id": string,
     "name": string,
-    "subtopics": Topic [],
-    "questions": Question []
+    "subTopicNames": List<string>,
+    "questions": List<Question>,
+    "user": User
+}
+```
+```
+User{
+   "id": string,
+   "name": string,
+   "timeStamp": string
+}
+```
+```
+Category{
+   "id": string,
+   "name": string,
+   "topicNames": List<string>,
+   "user": User
 }
 ```
