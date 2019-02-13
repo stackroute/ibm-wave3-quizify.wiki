@@ -1,36 +1,49 @@
+```
+Admin {
+    "id": string,
+    "name": string,
+    "timestamp": string
+}
+```
 ``` 
 Question {
     "id": string,
     "type": string,
     "statement": string,
-    "options": string [],
+    "options": [string],
     "answer": string,
-    "level": string,
+    "admin": Admin
+}
+```
+```
+QuestionSet {
+    "numberOfQuestions": number,
+    "questions": [Question:{}],
     "point": number,
-    "user": User
+    "time": number
+}
+```
+```
+Level {
+    "easy": QuestionSet{},
+    "medium": QuestionSet{},
+    "hard": QuestionSet{}
 }
 ```
 ```
 Topic {
     "id": string,
     "name": string,
-    "subTopicNames": List<string>,
-    "questions": List<Question>,
-    "user": User
-}
-```
-```
-User{
-   "id": string,
-   "name": string,
-   "timeStamp": string
+    "subTopics": [Topic:{}],
+    "questions": [Question:{}],
+    "admin": Admin
 }
 ```
 ```
 Category{
    "id": string,
    "name": string,
-   "topicNames": List<string>,
-   "user": User
+   "topics": [Topic:{}],
+   "admin": Admin
 }
 ```
