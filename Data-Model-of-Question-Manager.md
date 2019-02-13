@@ -34,6 +34,7 @@ Level {
 Topic {
     "id": string,
     "name": string,
+    "imageUrl": string,
     "subTopics": [Topic:{}],
     "questions": [Question:{}],
     "admin": Admin
@@ -41,9 +42,10 @@ Topic {
 ```
 ```
 Category{
-   "id": string,
-   "name": string,
-   "topics": [Topic:{}],
-   "admin": Admin
+    "id": string,
+    "name": string,
+    "imageUrl": string,
+    "topics": [Topic:{}],
+    "admin": Admin
 }
 ```
