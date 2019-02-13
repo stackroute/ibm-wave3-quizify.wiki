@@ -36,7 +36,7 @@ Topic {
     "name": string,
     "imageUrl": string,
     "subTopics": [Topic:{}],
-    "questions": [Question:{}],
+    "levels": level:{},
     "admin": Admin
 }
 ```
