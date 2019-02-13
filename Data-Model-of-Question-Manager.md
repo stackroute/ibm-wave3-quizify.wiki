@@ -1,8 +1,7 @@
 ```
 Admin {
     "id": string,
-    "name": string,
-    "timestamp": string
+    "name": string
 }
 ```
 ``` 
