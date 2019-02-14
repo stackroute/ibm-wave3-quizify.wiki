@@ -4,16 +4,11 @@ Admin {
     "name": string
 }
 ```
-```
-Level {
-    "time": number,
-    "point": number
-}
-```
 ``` 
 Question {
     "id": string,
-    "topicName": string,
+    "category": Category,
+    "topic": Topic,
     "level": string,
     "type": string,
     "statement": string,
@@ -27,9 +22,7 @@ Topic {
     "name": string,
     "imageUrl": string,
     "subTopics": [Topic:{}],
-    "easy": Level{},
-    "medium": Level{},
-    "hard": Level{}
+    "timeStamp": string,
     "admin": Admin
 }
 ```
@@ -37,7 +30,7 @@ Topic {
 Category{
     "name": string,
     "imageUrl": string,
-    "topics": [Topic:{}],
+    "timeStamp": string,
     "admin": Admin
 }
 ```
