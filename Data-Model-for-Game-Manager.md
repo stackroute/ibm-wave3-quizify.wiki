@@ -1,31 +1,36 @@
 ```
-Quiz{
-   "id": string,
-   "name": string,
-   "topics": Topic[],
-   "timeLimit": time,
-   "questions": Question[],
-   "level": string;
-}
-```
-```
-Topic {
+Admin {
     "id": string,
-    "name": string,
-    "subTopicNames": List<string>,
-    "questions": List<Question>,
-    "user": User
+    "name": string
 }
 ```
 ``` 
 Question {
     "id": string,
+    "category": Category,
+    "topic": Topic,
+    "level": string,
     "type": string,
     "statement": string,
-    "options": string [],
+    "options": [string],
     "answer": string,
-    "level": string,
-    "point": number,
-    "user": User
+    "admin": Admin
+}
+```
+```
+Topic {
+    "name": string,
+    "imageUrl": string,
+    "subTopics": [Topic:{}],
+    "timeStamp": string,
+    "admin": Admin
+}
+```
+```
+Category{
+    "name": string,
+    "imageUrl": string,
+    "timeStamp": string,
+    "admin": Admin
 }
 ```
