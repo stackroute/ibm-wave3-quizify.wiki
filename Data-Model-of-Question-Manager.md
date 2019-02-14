@@ -11,6 +11,7 @@ Question {
     "statement": string,
     "options": [string],
     "answer": string,
+    "leve": string,
     "admin": Admin
 }
 ```
@@ -35,6 +36,7 @@ Topic {
 ```
 ```
 Category{
+    "id": string,
     "name": string,
     "imageUrl": string,
     "topics": [Topic:{}],
