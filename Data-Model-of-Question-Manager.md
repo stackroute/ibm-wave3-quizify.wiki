@@ -23,25 +23,18 @@ QuestionSet {
 }
 ```
 ```
-Level {
-    "easy": QuestionSet{},
-    "medium": QuestionSet{},
-    "hard": QuestionSet{}
-}
-```
-```
 Topic {
-    "id": string,
     "name": string,
     "imageUrl": string,
     "subTopics": [Topic:{}],
-    "levels": level:{},
+    "easy": QuestionSet{},
+    "medium": QuestionSet{},
+    "hard": QuestionSet{}
     "admin": Admin
 }
 ```
 ```
 Category{
-    "id": string,
     "name": string,
     "imageUrl": string,
     "topics": [Topic:{}],
