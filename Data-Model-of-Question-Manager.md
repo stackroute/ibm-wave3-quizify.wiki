@@ -4,23 +4,22 @@ Admin {
     "name": string
 }
 ```
+```
+Level {
+    "time": number,
+    "point": number
+}
+```
 ``` 
 Question {
     "id": string,
+    "topicName": string,
+    "level": string,
     "type": string,
     "statement": string,
     "options": [string],
     "answer": string,
-    "leve": string,
     "admin": Admin
-}
-```
-```
-QuestionSet {
-    "numberOfQuestions": number,
-    "questions": [Question:{}],
-    "point": number,
-    "time": number
 }
 ```
 ```
@@ -28,9 +27,9 @@ Topic {
     "name": string,
     "imageUrl": string,
     "subTopics": [Topic:{}],
-    "easy": QuestionSet{},
-    "medium": QuestionSet{},
-    "hard": QuestionSet{}
+    "easy": Level{},
+    "medium": Level{},
+    "hard": Level{}
     "admin": Admin
 }
 ```
