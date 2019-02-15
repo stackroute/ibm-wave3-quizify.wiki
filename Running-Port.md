@@ -1,3 +1,9 @@
-GameManager -
-
-Question Manager - 
+```
+Game-Manager: 8102
+Question-Manager:8001
+Config-Server:8888
+Eureka-Service:9091
+Zuul-Service:8092
+User-Service: 8998
+User-authentication:8095
+``` 
