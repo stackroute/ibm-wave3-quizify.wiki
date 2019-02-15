@@ -34,3 +34,15 @@ Category{
     "admin": Admin
 }
 ```
+```
+Game{
+   "id": String,
+   "name": string,
+   "category": Category,
+   "playcount": number,
+   "questions": List<string>;
+   "admin": Admin,
+   "topic": Topic,
+   "level": String
+}
+```
