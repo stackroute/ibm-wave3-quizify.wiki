@@ -1,5 +1,5 @@
 1. POC of Kafka , producer and consumer dockerized. {Not Completed}
-2.  The Quizify product architechture and data models should be demonstrated and signed off.
+******2.  The Quizify product architechture and data models should be demonstrated and signed off. {Not Completed}******
 3.  POC of Web Socket . {Not Completed}
 4.  As a User, I should be able to view Quiz Cards and details.
 5.  POC of neo4j dockerized adding, updating, deleting nodes and relationships programmatically   via spring-boot.
