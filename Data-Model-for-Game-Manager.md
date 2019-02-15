@@ -40,7 +40,7 @@ Game{
    "name": string,
    "category": Category,
    "playcount": number,
-   "questions": List<string>;
+   "questions": [String:{}],;
    "admin": Admin,
    "topic": Topic,
    "level": String
