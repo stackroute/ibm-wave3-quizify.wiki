@@ -1,40 +1,29 @@
-```
-Admin {
-    "id": string,
-    "name": string
-}
-```
-``` 
+
 Question {
     "id": string,
-    "category": Category,
-    "topic": Topic,
+    "category": {
+      "name": string,
+      "imageUrl": string,
+      "timeStamp": string,
+      "admin": Admin
+    },
+    "topic": {
+      "name": string,
+      "imageUrl": string,
+      "subTopics": [Topic:{}],
+      "timeStamp": string,
+      "admin": Admin
+    },
     "level": string,
     "type": string,
     "statement": string,
     "options": [string],
     "answer": string,
-    "admin": Admin
+    "admin":    {
+       "id": string,
+       "name": string
+      }
 }
-```
-```
-Topic {
-    "name": string,
-    "imageUrl": string,
-    "subTopics": [Topic:{}],
-    "timeStamp": string,
-    "admin": Admin
-}
-```
-```
-Category{
-    "name": string,
-    "imageUrl": string,
-    "timeStamp": string,
-    "admin": Admin
-}
-```
-```
 Game{
    "id": String,
    "name": string,
