@@ -30,6 +30,9 @@ Question {
        "name": string
       }
 }
+
+?*******************************GAME MANAGER**********************?
+```
 Game{
    "id": String,
    "name": string,
