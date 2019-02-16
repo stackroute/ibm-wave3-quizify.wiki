@@ -31,7 +31,7 @@ Question {
       }
 }
 
-?*******************************GAME MANAGER**********************?
+_**GAME MANAGER**_
 ```
 Game{
     "id": String,
