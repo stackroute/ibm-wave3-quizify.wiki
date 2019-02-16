@@ -1,6 +1,6 @@
 ```
 Login{
-      "userid": string,
+      "userId": string,
       "password": string,
       "role": string
 }
