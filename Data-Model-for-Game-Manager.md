@@ -2,12 +2,12 @@
 Question {
     "id": string,
     "category": {
-      "name": string,
-      "imageUrl": string,
-      "timeStamp": string,
-      "admin":  {
-       "id": string,
-       "name": string
+        "name": string,
+        "imageUrl": string,
+        "timeStamp": string,
+        "admin":  {
+        "id": string,
+        "name": string
       }
     },
     "topic": {
@@ -34,61 +34,80 @@ Question {
 ?*******************************GAME MANAGER**********************?
 ```
 Game{
-   "id": String,
-   "name": string,
-   "category": {
-      "name": string,
-      "imageUrl": string,
-      "timeStamp": string,
-      "admin":  {
-       "id": string,
-       "name": string
-      },
-   "playcount": number,
-   "questions": [String:{{
-    "id": string,
+    "id": String,
+    "name": string,
     "category": {
-      "name": string,
-      "imageUrl": string,
-      "timeStamp": string,
-      "admin":  {
-       "id": string,
-       "name": string
-      }
-    },
+        "name": string,
+        "imageUrl": string,
+        "timeStamp": string,
+        "admin":  {
+            "id": string,
+            "name": string
+          }
+      },
+    "playcount": number,
+    "questions": [String:{{
+         "id": string,
+         "category": {
+         "name": string,
+         "imageUrl": string,
+         "timeStamp": string,
+         "admin":  {
+            "id": string,
+            "name": string
+           }
+     },
     "topic": {
-      "name": string,
-      "imageUrl": string,
-      "subTopics": [Topic:{}],
-      "timeStamp": string,
-      "admin":  {
-       "id": string,
-       "name": string
-      }
-    },
+         "name": string,
+         "imageUrl": string,
+         "subTopics": [Topic:{{
+                         "name": string,
+                          "imageUrl": string,
+                          "subTopics": [Topic:{}],
+                           "timeStamp": string,
+                            "admin":  {
+                                 "id": string,
+                                 "name": string
+                               }
+                           },.......}],
+         "timeStamp": string,
+         "admin":  {
+               "id": string,
+               "name": string
+             }
+        },
     "level": string,
     "type": string,
     "statement": string,
     "options": [string],
     "answer": string,
     "admin":    {
-       "id": string,
-       "name": string
+        "id": string,
+        "name": string
       }
-}}],;
+    }}],;
    "admin":  {
-       "id": string,
-       "name": string
+         "id": string,
+         "name": string
       },
    "topic": {
-      "name": string,
-      "imageUrl": string,
-      "subTopics": [Topic:{}],
-      "timeStamp": string,
-      "admin":  {
-       "id": string,
-       "name": string
-      },
-   "level": String
+       "name": string,
+       "imageUrl": string,
+       "subTopics": [Topic:{{
+                         "name": string,
+                          "imageUrl": string,
+                          "subTopics": [Topic:{}],
+                           "timeStamp": string,
+                            "admin":  {
+                                 "id": string,
+                                 "name": string
+                               }
+                           },........}],
+       "timeStamp": string,
+       "admin":  {
+           "id": string,
+           "name": string
+          },
+    "level": String
 }
 ```
