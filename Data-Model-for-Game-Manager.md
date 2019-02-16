@@ -5,14 +5,20 @@ Question {
       "name": string,
       "imageUrl": string,
       "timeStamp": string,
-      "admin": Admin
+      "admin":  {
+       "id": string,
+       "name": string
+      }
     },
     "topic": {
       "name": string,
       "imageUrl": string,
       "subTopics": [Topic:{}],
       "timeStamp": string,
-      "admin": Admin
+      "admin":  {
+       "id": string,
+       "name": string
+      }
     },
     "level": string,
     "type": string,
@@ -27,7 +33,14 @@ Question {
 Game{
    "id": String,
    "name": string,
-   "category": Category,
+   "category": {
+      "name": string,
+      "imageUrl": string,
+      "timeStamp": string,
+      "admin":  {
+       "id": string,
+       "name": string
+      },
    "playcount": number,
    "questions": [String:{{
     "id": string,
@@ -35,14 +48,20 @@ Game{
       "name": string,
       "imageUrl": string,
       "timeStamp": string,
-      "admin": Admin
+      "admin":  {
+       "id": string,
+       "name": string
+      }
     },
     "topic": {
       "name": string,
       "imageUrl": string,
       "subTopics": [Topic:{}],
       "timeStamp": string,
-      "admin": Admin
+      "admin":  {
+       "id": string,
+       "name": string
+      }
     },
     "level": string,
     "type": string,
@@ -54,8 +73,19 @@ Game{
        "name": string
       }
 }}],;
-   "admin": Admin,
-   "topic": Topic,
+   "admin":  {
+       "id": string,
+       "name": string
+      },
+   "topic": {
+      "name": string,
+      "imageUrl": string,
+      "subTopics": [Topic:{}],
+      "timeStamp": string,
+      "admin":  {
+       "id": string,
+       "name": string
+      },
    "level": String
 }
 ```
