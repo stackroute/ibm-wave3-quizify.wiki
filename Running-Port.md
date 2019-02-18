@@ -6,4 +6,6 @@ Eureka-Service:9091
 Zuul-Service:8092
 User-Service: 8998
 User-authentication:8095
+Kafka: 9092
+Web-Socket: 9093
 ``` 
