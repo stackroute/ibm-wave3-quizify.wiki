@@ -8,11 +8,11 @@ User-Service: 8999
 User-authentication:8095
 Kafka: 9092
 Web-Socket-service:- 9093
-Neo4j-service:- 8082 (edited) 
+Neo4j-service:- 8082
 mysql : 3306
 mongodb: 27017
 recomendation service: 8104
-search service: 8106 (edited) 
+search service: 8106
 single player engine: 8108
 matcher-service : 8110
 multi-player-service: 8112
