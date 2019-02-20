@@ -14,7 +14,7 @@ Topic {
                  "duration": 
                  "likes": number,
                  "noOfQuestion": number
-                }
+               }
      } 
 ```
 
@@ -34,6 +34,6 @@ Genre {
                  "duration": 
                  "likes": number,
                  "noOfQuestion": number
-                }
+               }
      } 
 ```
