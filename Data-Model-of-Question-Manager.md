@@ -8,7 +8,6 @@ Admin {
 Topic {
     "name": string,
     "imageUrl": string,
-    "subTopics": [Topic:{}],
     "timeStamp": number,
     "admin": {
                "id": string,
@@ -42,13 +41,13 @@ Question {
     "topic": {
                "name": string,
                "imageUrl": string,
-               "subTopics": [Topic:{}],
                "timeStamp": number,
                "admin": {
                           "id": string,
                           "name": string
                         }
              },
+    "tag": string,
     "level": string,
     "type": string,
     "statement": string,
