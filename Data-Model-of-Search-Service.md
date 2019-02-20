@@ -13,7 +13,7 @@ Topic {
                  "description": string,
                  "duration": 
                  "likes": number,
-                 "noOfQuestion": number
+                 "noOfQuestions": number
                }
       } 
 ```
@@ -33,7 +33,7 @@ Genre {
                  "description": string,
                  "duration": 
                  "likes": number,
-                 "noOfQuestion": number
+                 "noOfQuestions": number
                }
       } 
 ```
