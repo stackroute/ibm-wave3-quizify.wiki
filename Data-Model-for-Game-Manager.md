@@ -71,7 +71,7 @@ Game{
                                 "id": string,
                                 "name": string
                               },
-      "gener": string,
+      "genre": string,
       "tag": string,
       "questions": [String:{{
                                 "id": string,
