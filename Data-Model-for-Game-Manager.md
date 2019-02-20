@@ -36,6 +36,14 @@ _**GAME MANAGER**_
 Game{
       "id": String,
       "name": string,
+      "gener": string,
+      "liked": number,
+      "imageUrl": string,
+      "rules": string,
+      "playcount": number,
+      "level": string,
+      "timestamp": number,
+
       "category": {
           "name": string,
           "imageUrl": string,
@@ -45,7 +53,25 @@ Game{
               "name": string
             }
          },
-      "playcount": number,
+
+      "topic": {
+                    "name": string,
+                    "imageUrl": string,
+                    "subTopics": [Topic:{{
+                                          "name": string,
+                                          "imageUrl": string,
+                                          "subTopics": [Topic:{}],
+                                          "timeStamp": string,
+                                          "admin":{
+                                                   "id": string,
+                                                   "name": string
+                                                  }
+                                         },........}],
+                        "timeStamp": string,
+                        "admin":{
+                                "id": string,
+                                "name": string
+                              },
       "questions": [String:{{
                                 "id": string,
                                 "category": {
@@ -91,24 +117,5 @@ Game{
                  "id": string,
                  "name": string
                },
-      "topic": {
-                    "name": string,
-                    "imageUrl": string,
-                    "subTopics": [Topic:{{
-                                          "name": string,
-                                          "imageUrl": string,
-                                          "subTopics": [Topic:{}],
-                                          "timeStamp": string,
-                                          "admin":{
-                                                   "id": string,
-                                                   "name": string
-                                                  }
-                                         },........}],
-                        "timeStamp": string,
-                        "admin":{
-                                "id": string,
-                                "name": string
-                              },
-      "level": String
 }
 ```
