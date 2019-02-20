@@ -36,7 +36,6 @@ _**GAME MANAGER**_
 Game{
       "id": String,
       "name": string,
-      "gener": string,
       "liked": number,
       "imageUrl": string,
       "rules": string,
@@ -72,6 +71,8 @@ Game{
                                 "id": string,
                                 "name": string
                               },
+      "gener": string,
+      "tag": string,
       "questions": [String:{{
                                 "id": string,
                                 "category": {
