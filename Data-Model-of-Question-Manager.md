@@ -48,7 +48,6 @@ Question {
                         }
              },
     "tag": string,
-    "genre": string,
     "level": string,
     "type": string,
     "statement": string,
