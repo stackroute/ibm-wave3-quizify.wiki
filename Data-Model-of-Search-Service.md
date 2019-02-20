@@ -3,7 +3,7 @@ Topic {
        "topicId": string,
        "topicName": string,
        "imageUrl": string,
-       "game": {
+       "game": [{
                  "gameId": string,
                  "gameName": string,
                  "gamesPlayed": number,
@@ -13,7 +13,7 @@ Topic {
                  "duration": Timestamp
                  "likes": number,
                  "noOfQuestions": number
-               }
+               }]
       } 
 ```
 
@@ -22,7 +22,7 @@ Genre {
        "genreId": string,
        "genreName": string,
        "imageUrl": string,
-       "game": {
+       "game": [{
                  "gameId": string,
                  "gameName": string,
                  "gamesPlayed": number,
@@ -32,6 +32,6 @@ Genre {
                  "duration": Timestamp
                  "likes": number,
                  "noOfQuestions": number
-               }
+               }]
       } 
 ```
