@@ -10,7 +10,7 @@ Topic {
                  "level": string,
                  "imageUrl": string,
                  "description": string,
-                 "duration": 
+                 "duration": Timestamp
                  "likes": number,
                  "noOfQuestions": number
                }
@@ -29,7 +29,7 @@ Genre {
                  "level": string,
                  "imageUrl": string,
                  "description": string,
-                 "duration": 
+                 "duration": Timestamp
                  "likes": number,
                  "noOfQuestions": number
                }
