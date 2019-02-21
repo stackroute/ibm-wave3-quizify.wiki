@@ -1,10 +1,10 @@
 ```
 Topic {
-       "topicId": string,
+       "topicId": long,
        "topicName": string,
        "imageUrl": string,
        "game": [{
-                 "gameId": string,
+                 "gameId": long,
                  "gameName": string,
                  "gamesPlayed": number,
                  "level": string,
@@ -19,11 +19,11 @@ Topic {
 
 ```
 Genre {
-       "genreId": string,
+       "genreId": long,
        "genreName": string,
        "imageUrl": string,
        "game": [{
-                 "gameId": string,
+                 "gameId": long,
                  "gameName": string,
                  "gamesPlayed": number,
                  "level": string,
