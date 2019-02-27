@@ -1,6 +1,6 @@
+```
 player{
         "game": Game,
-        "selected": string,
-
- 
+        "userList": List<User>, 
 }
+```
