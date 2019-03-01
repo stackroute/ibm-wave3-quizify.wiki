@@ -1,10 +1,12 @@
 ```
 userRegistration{
-          "userId": string,
-          "password": string,
-          "confirmpassword": string,
-          "email-ID": string,
-          "interest": string[],
-          "gender": string
+           "userId": string,
+           "name": string,
+           "password": string,
+           "confirmPassword": string,
+           "emailId": string,
+           "topics": Topic[],
+           "genres": Genre[],
+           "gender": string
 }
-```
+``` 
