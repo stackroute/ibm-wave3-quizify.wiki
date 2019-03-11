@@ -1,6 +1,9 @@
 ```
 player{
         "game": Game,
-        "userList": List<User>, 
+        "playerId": number,
+        "playerscore": number,
+        "gameScore": number
+
 }
 ```
